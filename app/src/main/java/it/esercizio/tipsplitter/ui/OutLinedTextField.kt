@@ -1,4 +1,9 @@
 package it.esercizio.tipsplitter.ui.theme
 
-class OutLinedTextField {
+import androidx.compose.runtime.Composable
+
+
+@Composable
+fun OutlinedTextField(){
+
 }
